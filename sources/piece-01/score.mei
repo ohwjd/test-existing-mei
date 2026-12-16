@@ -57,7 +57,10 @@
                      <staffDef xml:id="staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="4" meter.unit="4"/>
                   </staffGrp>
                </scoreDef>
-               <section xml:id="section-1"></section>
+               <section xml:id="section-1">
+                  <pb xml:id="pb-1" n="1" facs="#surface-1"/>
+                  <pb xml:id="pb-2" n="2" facs="#surface-2"/>
+               </section>
             </score>
          </mdiv>
       </body>

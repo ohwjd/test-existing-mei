@@ -1,0 +1,72 @@
+{
+	"note": "Corrected layout boxes, in the page image's pixel space. The measure zones in score.mei are the measure boxes grown by a margin.",
+	"pages": [
+		{
+			"image": "../img/01.jpg",
+			"measures": [],
+			"staves": [
+				{
+					"ulx": 510,
+					"uly": 778,
+					"lrx": 2445,
+					"lry": 869
+				},
+				{
+					"ulx": 519,
+					"uly": 1064,
+					"lrx": 2445,
+					"lry": 1159
+				},
+				{
+					"ulx": 517,
+					"uly": 1274,
+					"lrx": 2440,
+					"lry": 1354
+				},
+				{
+					"ulx": 185,
+					"uly": 1627,
+					"lrx": 2443,
+					"lry": 1718
+				},
+				{
+					"ulx": 185,
+					"uly": 1947,
+					"lrx": 2450,
+					"lry": 2040
+				},
+				{
+					"ulx": 188,
+					"uly": 2150,
+					"lrx": 2440,
+					"lry": 2240
+				},
+				{
+					"ulx": 188,
+					"uly": 2508,
+					"lrx": 2440,
+					"lry": 2606
+				},
+				{
+					"ulx": 180,
+					"uly": 2816,
+					"lrx": 2440,
+					"lry": 2916
+				},
+				{
+					"ulx": 188,
+					"uly": 3030,
+					"lrx": 2443,
+					"lry": 3116
+				}
+			],
+			"grandstaves": []
+		},
+		{
+			"image": "../img/02.jpg",
+			"measures": [],
+			"staves": [],
+			"grandstaves": []
+		}
+	]
+}
